@@ -1,4 +1,9 @@
-node_modules
+node_modules/
 .env
-dist
-build
+dist/
+build/
+API/vendor/
+API/uploads/
+.vscode/
+.DS_Store
+*.log
